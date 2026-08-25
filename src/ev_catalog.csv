@@ -1,0 +1,128 @@
+Brand,Model,Variant,MSRP AUD,Driveaway Est AUD,WLTP Range km,Battery kWh,Body Style,Efficiency Wh/km,Drive Type,Screen,Sunroof,V2L,Boot Space,Apple CarPlay,Market Status
+MG,MG4 EV Urban,Essence 43,29990,31990,316,43,Hatch,136,FWD,10.25in,No,Yes,382,Yes,Available
+MG,MG4 EV Urban,Essence 54,32990,34990,405,54,Hatch,133,FWD,10.25in,No,Yes,382,Yes,Available
+GAC Aion,UT,Premium,31990,32990,430,60,Hatch,140,FWD,14.6in,No,No,321,Yes,Available
+GAC Aion,UT,Luxury,35990,37590,430,60,Hatch,140,FWD,14.6in,Glass,No,321,Yes,Available
+BYD,Atto 1,Essential,23990,26990,300,38,Hatch,130,FWD,12.8in,No,Yes,230,Yes,Forecast Probable
+BYD,Atto 2,Premium,31990,34990,345,45.1,SUV,145,FWD,12.8in,Yes,Yes,400,Yes,Confirmed Incoming
+BYD,Atto 3,Standard,42990,44990,345,49.9,SUV,145,FWD,12.8in,Yes,Yes,440,Yes,Available
+BYD,Atto 3,Extended,44990,46990,420,60.5,SUV,150,FWD,15.6in,Yes,Yes,440,Yes,Available
+BYD,Dolphin,Dynamic,36890,38890,340,44.9,Hatch,132,FWD,12.8in,No,Yes,345,Yes,Available
+BYD,Dolphin,Premium,42990,44990,427,60.4,Hatch,140,FWD,12.8in,No,Yes,345,Yes,Available
+BYD,Seal,Dynamic,49138,51990,460,61.4,Sedan,134,RWD,15.6in,Glass,Yes,400,Yes,Available
+BYD,Seal,Premium,52990,55990,570,82.5,Sedan,145,RWD,15.6in,Glass,Yes,400,Yes,Available
+BYD,Seal,Performance,65990,68990,520,82.5,Sedan,159,AWD,15.6in,Glass,Yes,400,Yes,Available
+BYD,Sealion 7,Dynamic,53990,56990,480,71.8,SUV,150,RWD,15.6in,Glass,Yes,520,Yes,Available
+BYD,Sealion 7,Premium,58990,61990,567,82.5,SUV,146,RWD,15.6in,Glass,Yes,520,Yes,Available
+BYD,Sealion 7,Performance,63990,66990,520,82.5,SUV,160,AWD,15.6in,Glass,Yes,520,Yes,Available
+Tesla,Model 3,RWD,54900,57900,513,60,Sedan,117,RWD,15.4in,Glass,No,594,No,Available
+Tesla,Model 3,Long Range,64900,67900,629,75,Sedan,119,AWD,15.4in,Glass,No,594,No,Available
+Tesla,Model 3,Performance,80900,84500,528,75,Sedan,142,AWD,15.4in,Glass,No,594,No,Available
+Tesla,Model Y,RWD,60900,63900,455,60,SUV,140,RWD,15in,Glass,No,854,No,Available
+Tesla,Model Y,Long Range,69900,72900,533,75,SUV,141,AWD,15in,Glass,No,854,No,Available
+Tesla,Model Y,Performance,82900,86500,514,75,SUV,154,AWD,15in,Glass,No,854,No,Available
+MG,MG4,Excite 51,37990,39990,350,51,Hatch,146,RWD,10.25in,No,Yes,363,Yes,Available
+MG,MG4,Excite 64,41990,43990,450,64,Hatch,142,RWD,10.25in,No,Yes,363,Yes,Available
+MG,MG4,64 Essence,42990,44990,435,64,Hatch,147,RWD,10.25in,No,Yes,363,Yes,Available
+MG,MG4,77 Essence,47990,49990,530,77,Hatch,145,RWD,10.25in,No,Yes,363,Yes,Available
+MG,MG4,XPower,55990,58990,385,64,Hatch,166,AWD,10.25in,No,Yes,363,Yes,Available
+MG,ZS EV,Excite,34990,36990,320,50.3,SUV,157,FWD,10.1in,No,No,359,Yes,Available
+MG,ZS EV,Essence,37990,39990,320,50.3,SUV,157,FWD,10.1in,Yes,No,359,Yes,Available
+MG,ZS EV,Long Range,39990,42990,440,72.6,SUV,165,FWD,10.1in,Yes,No,359,Yes,Available
+MG,S6 EV,Standard,44990,47990,420,62,SUV,148,RWD,15.6in,No,Yes,500,Yes,Available
+MG,S6 EV,Long Range,49990,52990,530,77,SUV,145,RWD,15.6,Yes,Yes,500,Yes,Available
+Geely,EX5,Inspire,45990,48990,450,68.4,SUV,150,FWD,15.4in,Yes,Yes,461,Yes,Available
+Geely,EX5,Premium,49990,52990,450,68.4,SUV,150,FWD,15.4in,Yes,Yes,461,Yes,Available
+Geely,EX2,Standard,29990,32990,410,58,Hatch,140,RWD,14.6in,No,No,375,Yes,Forecast Probable
+GAC Aion,V,Standard,49990,52990,400,65,SUV,150,FWD,14.6in,No,Yes,427,Yes,Confirmed Incoming
+GAC Aion,V,Luxury,55990,58990,520,75,SUV,145,FWD,14.6in,Yes,Yes,427,Yes,Confirmed Incoming
+Kia,EV3,Air,47990,50990,436,58.3,SUV,145,FWD,12.3in,No,Yes,460,Yes,Available
+Kia,EV3,Earth,52990,55990,600,81.4,SUV,142,FWD,12.3in,No,Yes,460,Yes,Available
+Kia,EV3,GT-Line,57990,60990,560,81.4,SUV,149,FWD,12.3in,Yes,Yes,460,Yes,Available
+Kia,EV5,Air,52990,55990,400,64.2,SUV,161,FWD,12.3in,No,Yes,513,Yes,Available
+Kia,EV5,Earth,56990,59990,555,81.4,SUV,150,FWD,12.3in,Yes,Yes,513,Yes,Available
+Kia,EV5,GT-Line,63990,66990,500,81.4,SUV,163,AWD,12.3in,Yes,Yes,513,Yes,Available
+Kia,EV6,Air,69990,72990,528,77.4,SUV,149,RWD,Dual 12.3,No,Yes,490,Yes,Available
+Kia,EV6,GT-Line,72990,75990,528,77.4,SUV,155,AWD,Dual 12.3,Yes,Yes,490,Yes,Available
+Kia,EV6,GT,92990,96990,424,77.4,SUV,182,AWD,Dual 12.3,Yes,Yes,490,Yes,Available
+Kia,EV9,Air,91990,95990,443,76.1,SUV,195,RWD,Dual 12.3,No,Yes,828,Yes,Available
+Kia,EV9,Earth,102990,106990,512,99.8,SUV,202,AWD,Dual 12.3,No,Yes,828,Yes,Available
+Kia,EV9,GT-Line,115990,120990,505,99.8,SUV,210,AWD,Dual 12.3,Yes,Yes,828,Yes,Available
+Hyundai,Inster,Standard,34990,37990,300,42,SUV,130,FWD,10.25in,No,No,280,Yes,Confirmed Incoming
+Hyundai,Inster,Extended,39990,42990,355,49,SUV,135,FWD,10.25in,No,Yes,280,Yes,Confirmed Incoming
+Hyundai,Kona Electric,Standard,49990,52990,377,48.6,SUV,146,FWD,12.3in,No,No,466,Yes,Available
+Hyundai,Kona Electric,Extended,54990,57990,505,64.8,SUV,145,FWD,12.3in,Yes,No,466,Yes,Available
+Hyundai,Ioniq 5,Standard,62000,65000,384,58,SUV,143,RWD,12.3in,No,No,527,Yes,Available
+Hyundai,Ioniq 5,Dynamiq,69990,72990,507,77.4,SUV,155,RWD,12.3in,Yes,Yes,527,Yes,Available
+Hyundai,Ioniq 5,Epiq,76990,79990,454,77.4,SUV,169,AWD,12.3in,Yes,Yes,527,Yes,Available
+Hyundai,Ioniq 6,Dynamiq,65500,68500,614,77.4,Sedan,135,RWD,12.3in,No,Yes,401,Yes,Available
+Hyundai,Ioniq 6,Techniq,74990,77990,614,77.4,Sedan,135,RWD,12.3in,Yes,Yes,401,Yes,Available
+Hyundai,Ioniq 6,Epiq,81000,84500,519,77.4,Sedan,149,AWD,12.3in,Yes,Yes,401,Yes,Available
+Leapmotor,B10,Standard,34990,36990,380,48,SUV,140,RWD,14.6in,No,No,420,Yes,Confirmed Incoming
+Leapmotor,B10,Design,38990,40990,420,56,SUV,145,RWD,14.6in,Yes,No,420,Yes,Confirmed Incoming
+Leapmotor,C10,Style,41990,44990,420,69.9,SUV,151,RWD,14.6in,No,Yes,581,Yes,Available
+Leapmotor,C10,Luxury,45990,48990,530,69.9,SUV,145,RWD,14.6in,Yes,Yes,581,Yes,Available
+XPeng,G6,Standard,54990,57990,435,66,SUV,152,RWD,14.96in,Glass,Yes,571,Yes,Available
+XPeng,G6,Long Range,59990,62990,570,87.5,SUV,145,RWD,14.96in,Glass,Yes,571,Yes,Available
+Zeekr,X,RWD,56990,59990,540,66,SUV,142,RWD,14.6in,Glass,Yes,362,Yes,Available
+Zeekr,X,AWD,64990,67990,470,66,SUV,155,AWD,14.6in,Glass,Yes,362,Yes,Available
+Zeekr,7X,Standard,69990,73990,480,75,SUV,156,RWD,16in,Glass,Yes,600,Yes,Confirmed Incoming
+Zeekr,7X,Long Range,78990,82990,615,100,SUV,150,AWD,16in,Glass,Yes,600,Yes,Confirmed Incoming
+Polestar,2,Standard Range,62900,65900,518,69,Sedan,133,RWD,11.2in,No,No,405,Yes,Available
+Polestar,2,Long Range,67900,70900,655,82,Sedan,140,RWD,11.2in,Glass,No,405,Yes,Available
+Polestar,2,Dual Motor,71900,74900,591,82,Sedan,150,AWD,11.2in,Glass,No,405,Yes,Available
+Polestar,4,Standard Range,68900,71900,510,86,SUV Coupe,143,RWD,15.4in,Glass,No,526,Yes,Available
+Polestar,4,Long Range,78900,82900,620,100,SUV Coupe,150,AWD,15.4in,Glass,No,526,Yes,Available
+Volvo,EX30,Core,54990,57990,344,51,SUV,148,RWD,12.3in,No,No,318,Yes,Available
+Volvo,EX30,Single Motor,59990,62990,480,69,SUV,145,RWD,12.3in,Glass,No,318,Yes,Available
+Volvo,EX30,Twin Motor,69990,72990,460,69,SUV,150,AWD,12.3in,Glass,No,318,Yes,Available
+Volvo,XC40 Recharge,Single Motor,76990,79990,460,69,SUV,150,RWD,9in,No,No,452,Yes,Available
+Volvo,XC40 Recharge,Twin Motor,85990,89990,500,82,SUV,164,AWD,9in,Yes,No,452,Yes,Available
+Volvo,EX90,Single Motor,109990,114990,580,104,SUV,179,RWD,14.5in,Glass,No,655,Yes,Available
+Volvo,EX90,Twin Motor,124990,129990,600,111,SUV,180,AWD,14.5in,Glass,No,655,Yes,Available
+BMW,iX1,eDrive20,78900,82900,475,64.7,SUV,136,FWD,10.7in,No,No,490,Yes,Available
+BMW,iX1,xDrive30,84900,88900,440,64.7,SUV,165,AWD,10.7in,Yes,No,490,Yes,Available
+BMW,i4,eDrive35,89900,93900,483,70.2,Sedan,150,RWD,14.9in,Yes,No,470,Yes,Available
+BMW,i4,eDrive40,102900,106900,590,83.9,Sedan,142,RWD,14.9in,Yes,No,470,Yes,Available
+BMW,i4,M50,133900,139900,520,83.9,Sedan,161,AWD,14.9in,Yes,No,470,Yes,Available
+BMW,iX,xDrive40,110900,115900,425,76.6,SUV,180,AWD,14.9in,No,No,500,Yes,Available
+BMW,iX,xDrive50,136900,142900,630,111.5,SUV,180,AWD,14.9in,Panoramic,No,500,Yes,Available
+BMW,iX,M60,196900,204900,566,111.5,SUV,197,AWD,14.9in,Panoramic,No,500,Yes,Available
+Mercedes-Benz,EQA,250,85900,89900,560,70.5,SUV,150,FWD,10.25in,Yes,No,340,Yes,Available
+Mercedes-Benz,EQA,350 4MATIC,102900,106900,496,66.5,SUV,167,AWD,10.25in,Yes,No,340,Yes,Available
+Mercedes-Benz,EQE SUV,300,124900,129900,539,89,SUV,165,RWD,12.3in,Yes,No,520,Yes,Available
+Mercedes-Benz,EQE SUV,350,139900,145900,550,90.6,SUV,180,AWD,Hyperscreen,Yes,No,520,Yes,Available
+Mercedes-Benz,EQE SUV,500,164900,171900,505,90.6,SUV,190,AWD,Hyperscreen,Yes,No,520,Yes,Available
+Audi,Q4 e-tron,40,79900,83900,520,82,SUV,158,RWD,11.6in,No,No,520,Yes,Available
+Audi,Q4 e-tron,45,88900,92900,524,82,SUV,160,AWD,11.6in,Yes,No,520,Yes,Available
+Audi,Q8 e-tron,50,134900,140900,491,95,SUV,201,AWD,10.1in,Yes,No,569,Yes,Available
+Audi,Q8 e-tron,55,147900,153900,582,114,SUV,206,AWD,10.1in,Yes,No,569,Yes,Available
+Audi,e-tron GT,quattro,189900,196900,488,93,Sedan,190,AWD,12.3in,Glass,No,405,Yes,Available
+Audi,e-tron GT,RS,249900,257900,472,93,Sedan,202,AWD,12.3in,Carbon,No,366,Yes,Available
+Porsche,Macan Electric,Base,118400,124400,641,100,SUV,159,RWD,12.6in,No,No,540,Yes,Available
+Porsche,Macan Electric,4,133700,139700,613,100,SUV,165,AWD,12.6in,Panoramic,No,540,Yes,Available
+Porsche,Macan Electric,Turbo,180100,187100,591,100,SUV,188,AWD,12.6in,Panoramic,No,540,Yes,Available
+Porsche,Taycan,Base,174500,181500,590,89,Sedan,167,RWD,16.8in,No,No,407,Yes,Available
+Porsche,Taycan,4S,216300,224300,560,89,Sedan,177,AWD,16.8in,Glass,No,407,Yes,Available
+Porsche,Taycan,Turbo,307500,316500,630,105,Sedan,180,AWD,16.8in,Glass,No,407,Yes,Available
+Porsche,Taycan,Turbo S,363800,373800,558,105,Sedan,189,AWD,16.8in,Glass,No,407,Yes,Available
+GWM,Ora,Standard Range,35990,37990,310,48,Hatch,140,FWD,10.25in,No,No,228,Yes,Available
+GWM,Ora,Long Range,40990,42990,420,63,Hatch,138,FWD,10.25in,No,No,228,Yes,Available
+GWM,Ora,GT,43990,45990,400,63,Hatch,145,FWD,10.25in,Yes,No,228,Yes,Available
+Ford,E-Transit,Trend LWB,104990,109990,307,68,Van,220,RWD,12in,No,No,11300,Yes,Available
+LDV,eDeliver 7,Mid Roof LWB,66990,69990,320,88,Van,210,FWD,12.3in,No,Yes,6700,Yes,Available
+LDV,eDeliver 3,SWB,54990,57990,228,50.2,Van,210,FWD,7in,No,No,4800,Yes,Available
+LDV,eDeliver 9,LWB Mid,99990,104990,280,88.5,Van,245,RWD,10.1in,No,No,10900,Yes,Available
+LDV,eT60,Double Cab Ute,92990,95990,330,88.5,Ute / Truck,268,RWD,10.1in,No,No,1000,Yes,Available
+Foton,T5 Electric,Light Truck,140000,145000,180,81.1,Ute / Truck,380,RWD,8in,No,No,4500,No,Available
+BYD,Shark 6,Premium AWD,65000,68000,450,80,Ute / Truck,180,AWD,15.6in,Glass,Yes,1100,Yes,Confirmed Incoming
+Peugeot,e-Partner,Pro SWB,59990,62990,245,50,Van,170,FWD,8in,No,No,3800,Yes,Available
+Mercedes-Benz,eSprinter,Panel Van MWB,124900,129990,440,113,Van,230,RWD,10.25in,No,No,11000,Yes,Available
+Deepal,S07,Single Motor RWD,53900,56900,485,66.8,SUV,140,RWD,15.6in,Yes,Yes,445,Yes,Available
+Deepal,L07,Single Motor RWD,52900,55900,540,66.8,Sedan,130,RWD,15.6in,Yes,Yes,430,Yes,Available
+Denza,D9,Premium AWD,91990,95990,520,103,SUV,210,AWD,15.6in,Yes,Yes,910,Yes,Available
+Nico,ET5,Premium Touring,58900,61900,456,75,Sedan,140,RWD,12.8in,Glass,Yes,385,Yes,Available
+Nico,EL6,Performance SUV,72900,75900,483,75,SUV,155,AWD,12.8in,Glass,Yes,570,Yes,Available
+Xiaomi,SU7,Max Performance,74900,78900,643,101,Sedan,142,AWD,16.1in,Glass,No,517,Yes,Available
+Firefly,H1,Standard Hatch,29990,31990,320,42,Hatch,130,FWD,10.25in,No,No,280,Yes,Available
+Mazda,MX-30,Astina EV,44990,46990,224,35.5,SUV,165,FWD,8.8in,Yes,No,311,Yes,Available

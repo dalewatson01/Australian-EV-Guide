@@ -1,0 +1,9 @@
+{
+  "annualKm": 18000,
+  "petrolPrice": 1.98,
+  "petrolEconomy": 8.2,
+  "powerTariff": 0.19,
+  "solarRate": 0,
+  "gridRate": 0.19,
+  "adminPasskey": "ev-admin-2026"
+}

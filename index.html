@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" class="h-full bg-[#f7f5f2]">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="EV Route HUD" />
+    <meta name="theme-color" content="#064e3b" />
+    <title>Australian EV Navigation and Tour Planner — Australian EV Multitool</title>
+    <!-- Elegant Ledger & Editorial Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+    
+    <!-- Leaflet Map Assets loaded with standard CORS to avoid cross-origin script error reporting -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="anonymous" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="anonymous"></script>
+    <style>
+      body {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        background-color: #f7f5f2;
+        color: #1a1a1a;
+        margin: 0;
+        height: 100%;
+      }
+      .font-serif-editorial {
+        font-family: 'Playfair Display', 'Georgia', serif;
+      }
+      .font-mono-editorial {
+        font-family: 'JetBrains Mono', monospace;
+      }
+      .font-gothic {
+        font-family: 'UnifrakturMaguntia', 'Old English Text MT', 'Cloister Black', 'Textur', serif;
+      }
+    </style>
+  </head>
+  <body class="h-full">
+    <div id="root" class="h-full"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
